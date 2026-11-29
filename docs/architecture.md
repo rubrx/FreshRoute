@@ -13,12 +13,15 @@ Team: Rubrangso (full-stack + infra), Monish (AI/ML), Tanishq (management/ops). 
 ## Data flow
 
 ```
-Agmarknet (18yr history)          data.gov.in (live daily)
+CEDA API (history, 2019-)             data.gov.in (live daily)
          ↓                                  ↓
    ingestion/                          ingestion/
-   agmarknet_client.py            datagovin_client.py
+   ceda_fetch.py → ceda_loader.py      datagovin_client.py
+   (CEDA names mapped onto ours)
          ↓                                  ↓
    normalize → quality → upsert → market_daily (TimescaleDB)
+                                           ↓
+                          forecasting/  (LightGBM P10/P50/P90, 1–3 days ahead)
                                            ↓
                               decision/recommender.py
                                     ↙         ↘
@@ -36,12 +39,12 @@ Agmarknet (18yr history)          data.gov.in (live daily)
 
 | Module | What it does |
 |---|---|
-| `backend/ingestion/` | Pulls Agmarknet historical + data.gov.in daily → TimescaleDB |
+| `backend/ingestion/` | Pulls CEDA history (the Agmarknet API now needs a CAPTCHA) + data.gov.in daily → TimescaleDB; maps CEDA mandi names onto ours |
 | `backend/cost/` | Converts ₹/quintal quote to net ₹/tonne after freight, APMC, cess, entry fee, labour, weighment |
 | `backend/decision/` | Recommender: resolves geocoords, estimates spoilage, ranks mandis by net ₹/tonne |
 | `backend/analysis/` | Market intelligence: price percentile rank, vs-state-median signals |
 | `backend/freshness/` | Distance matrix via OSRM (Phase 4 will add Open-Meteo weather profile) |
-| `backend/forecasting/` | Seasonal arrival index (LightGBM quantile forecaster ships in Phase 3) |
+| `backend/forecasting/` | LightGBM P10/P50/P90 price forecaster (1–3 days ahead), baselines, backtest, serving; seasonal arrival index. See [`forecasting.md`](forecasting.md) |
 | `backend/api/` | FastAPI — exposes recommend, prices, arbitrage, cost estimate, geo, intel |
 | `frontend/` | Next.js App Router — mobile-first UI |
 
@@ -51,7 +54,7 @@ Agmarknet (18yr history)          data.gov.in (live daily)
 
 | Endpoint | What |
 |---|---|
-| `GET /recommend` | Core — ranked mandis + spoilage + cost breakdown |
+| `GET /recommend` | Core — ranked mandis + spoilage + cost breakdown + forecast price range (P10/P50/P90) |
 | `GET /markets/prices` | Live prices by commodity + state |
 | `GET /markets/arbitrage` | Same-day spread (high − low) per state |
 | `GET /markets/facets` | Available commodities and states |
@@ -60,6 +63,7 @@ Agmarknet (18yr history)          data.gov.in (live daily)
 | `GET /intel/commodity-overview` | National median, peak, top state per commodity |
 | `GET /intel/seasonal` | Arrival index by ISO week (lean vs glut signal) |
 | `GET /summary` | KPI cards for the home page |
+| `GET /forecast/info` | Is a forecast model loaded, trained-through date, backtest summary |
 
 ---
 
@@ -71,10 +75,10 @@ Agmarknet (18yr history)          data.gov.in (live daily)
 |---|---|---|
 | Language | Python 3.11+ | Monish's stack; `agmarknet` SDK is Python; first-class pandas/LightGBM |
 | Database | Postgres 16 + TimescaleDB | Time-series partitioning on `market_daily`; standard SQL; handles the panel on a laptop |
-| Ingestion | `agmarknet` PyPI SDK | Only free source with **arrival volumes** — arrivals predict gluts; data.gov.in has prices only |
+| Ingestion | CEDA Agri-Market Data API (history) + data.gov.in (live) | The Agmarknet API now requires a CAPTCHA per request and data.gov.in serves only the current day; CEDA republishes the same market-level prices through a free API (40 calls/hour per key) |
 | Routing | OSRM self-hosted on Geofabrik India | Free forever, no rate limits, offline; MLD algo for lower RAM than CH |
 | Weather | Open-Meteo | Free, no key, hourly along OSRM polyline (Phase 4) |
-| Forecasting | LightGBM quantile (P10/P50/P90) | Best tabular time-series; handles categorical `market_id` natively |
+| Forecasting | LightGBM quantile (P10/P50/P90), pooled across commodities and states | Best tabular time-series; measured 11–13% lower pinball loss than a naive baseline over 2022–2025 (see forecasting.md) |
 | Freshness | Analytical Q₁₀ decay | Physics is well-modeled; a trained model here would be noise-fitting |
 | Serving | FastAPI | OpenAPI schema out of the box; pydantic validation |
 | Frontend | Next.js (App Router) | SSR, mobile performance, RSC for data-heavy pages |
@@ -127,7 +131,7 @@ Plain numbered SQL files (`backend/db/migrations/NNN_*.sql`), custom runner. No 
 |---|---|---|
 | 1. Data foundation | 1–2 | Done — Agmarknet ingestion, TimescaleDB schema |
 | 2. Cost + freshness reference | 2–4 | Done — AH-66 shelf-life CSV, cost model, OSRM bootstrap |
-| 3. Forecasting | 3, 5–7 | Next — LightGBM quantile + backtest harness |
+| 3. Forecasting | 3, 5–7 | Done — LightGBM quantile forecaster, rolling-origin backtest, wired into `/recommend` (needs ≥3 recent reports per mandi; Karnataka unlocks as daily pulls accumulate) |
 | 4. Freshness engine | 5–6 | After Phase 3 — OSRM + Open-Meteo temperature profile |
 | 5. Decision engine + dashboard | 7–9 | ✓ MVP shipped — frontend live |
 | 6. Alerts + counterfactual | 9–11 | Pending |

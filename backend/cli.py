@@ -167,12 +167,14 @@ def forecast_backtest(
     series = load_series()
     ds, enc = make_dataset(series)
     info = {
-        "price observations used": f"{len(series):,}",
-        "mandi-commodity series": f"{series.groupby(['market_id', 'commodity']).ngroups:,}",
-        "mandis": f"{series['market_id'].nunique():,}",
-        "states": ", ".join(sorted(series["state"].unique())),
-        "commodities": ", ".join(sorted(series["commodity"].unique())),
-        "dates": f"{series['date'].min().date()} to {series['date'].max().date()}",
+        "price observations modelled": f"{len(ds):,} (days a mandi reported, in series with enough history)",
+        "mandi-commodity series": f"{ds.groupby(['market_id', 'commodity']).ngroups:,}",
+        "mandis": f"{ds['market_id'].nunique():,}",
+        "states": ", ".join(enc.states),
+        "commodities": ", ".join(enc.commodities),
+        "data span": f"{ds['date'].min().date()} to {ds['date'].max().date()} "
+                     f"(backtested on {years})",
+        "series left out": "mandi-commodity pairs with fewer than 30 observations (live-feed-only mandis)",
     }
     results, preds = run_backtest(
         ds, enc, test_years=[int(y) for y in _split(years)],

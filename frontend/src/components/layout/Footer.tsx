@@ -57,6 +57,11 @@ export function Footer() {
             </p>
             <p className="text-xs text-[color:var(--color-fg-muted)]">data.gov.in</p>
             <p className="text-xs text-[color:var(--color-fg-muted)]">Agmarknet</p>
+            <p className="mt-1 max-w-[420px] text-xs text-[color:var(--color-fg-muted)]">
+              Historical prices used to train the price forecast: CEDA Agri-Market Data,
+              Centre for Economic Data and Analysis, Ashoka University (source: Directorate of
+              Marketing &amp; Inspection, Government of India).
+            </p>
           </div>
           <span className="text-xs text-[color:var(--color-fg-dim)]">
             &copy; 2026 FreshRoute
