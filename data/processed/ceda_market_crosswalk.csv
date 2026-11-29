@@ -1,0 +1,198 @@
+ceda_market_id,ceda_market_name,ceda_state,ceda_district,n_rows,market_id,our_state,our_district,our_name,score,method,candidates,matched
+1461,Phaltan,Maharashtra,Satara,1397,,,,,0.0,unmatched,APMC Patan [Satara] 0.83; APMC Palam [Parbhani] 0.67; APMC Ghatanji [Yavatmal] 0.67,False
+577,Manchar,Maharashtra,Pune,953,,,,,0.0,unmatched,APMC Mandhal [Nagpur] 0.71; APMC Achalpur [Amarawati] 0.67; APMC Manmad [Nashik] 0.62,False
+4764,Nampur,Maharashtra,Nashik,881,,,,,0.0,unmatched,APMC Nagpur [Nagpur] 0.83; APMC Indapur [Pune] 0.77; APMC Islampur [Sangli] 0.71,False
+3110,Pune(Hadapsar),Maharashtra,Pune,578,,,,,0.0,unmatched,Pune(Khadiki) [Pune] 0.64,False
+1449,Dindori,Maharashtra,Nashik,556,,,,,0.0,unmatched,Dindori(Vani) [Nashik] 0.74; APMC Sindi [Wardha] 0.67,False
+571,Chalisgaon,Maharashtra,Jalgaon,342,,,,,0.0,unmatched,APMC Jalgaon [Jalgaon] 0.71; APMC Tasgaon [Sangli] 0.71; APMC Naigaon [Nanded] 0.71,False
+2490,Kolhapur(Malkapur),Maharashtra,Kolhapur,172,,,,,0.0,unmatched,Kolhapur(Laxmipuri) [Kolhapur] 0.74; APMC Kolhapur [Kolhapur] 0.64; APMC Malkapur [Buldhana] 0.64,False
+1466,Kurdwadi,Maharashtra,Solapur,143,,,,,0.0,unmatched,APMC Karad [Satara] 0.62,False
+494,Dharampur,Himachal Pradesh,Solan,53,,,,,0.0,unmatched,SMY Rampur [Shimla] 0.80; PMY Hamirpur [Hamirpur] 0.71; SMY Palampur [Kangra] 0.71,False
+522,Kollegal,Karnataka,Chamarajanagar,24,,,,,0.0,unmatched,Kolar APMC [Kolar] 0.62,False
+2906,Namhol(Bilaspur),Himachal Pradesh,Bilaspur,4,,,,,0.0,unmatched,PMY Bilaspur [Bilaspur] 0.70,False
+1452,Jaysingpur,Maharashtra,Kolhapur,2,,,,,0.0,unmatched,APMC Gangapur [Chattrapati Sambhajinagar] 0.67; APMC Nagpur [Nagpur] 0.62; APMC Jintur [Parbhani] 0.62,False
+2383,Suragana,Maharashtra,Nashik,1,,,,,0.0,unmatched,APMC Satana [Nashik] 0.71; APMC Ralegaon [Yavatmal] 0.62; APMC Purna [Parbhani] 0.62,False
+527,Tarikere,Karnataka,Chikmagalur,0,,,,,0.0,unmatched,Madikeri APMC [Kodagu] 0.62,False
+737,Chikkamagalore,Karnataka,Chikmagalur,0,,,,,0.0,unmatched,Chickkaballapura APMC [Chikkaballapur] 0.60,False
+738,Moodigere,Karnataka,Chikmagalur,0,,,,,0.0,unmatched,,False
+115,Dharwar,Karnataka,Dharwad,0,,,,,0.0,unmatched,Harihara APMC [Davangere] 0.67,False
+116,Hubli (Amaragol),Karnataka,Dharwad,0,,,,,0.0,unmatched,,False
+529,Annigeri,Karnataka,Dharwad,0,,,,,0.0,unmatched,Channagiri APMC [Davangere] 0.67; Madikeri APMC [Kodagu] 0.62,False
+531,Kalagategi,Karnataka,Dharwad,0,,,,,0.0,unmatched,Kalaburagi APMC [Kalaburagi] 0.70,False
+751,Kundagol,Karnataka,Dharwad,0,,,,,0.0,unmatched,,False
+508,Harappana Halli,Karnataka,Davanagere,0,,,,,0.0,unmatched,HarappanaHalli APMC [Davangere] 0.62; Harihara APMC [Davangere] 0.61,False
+740,Sringeri,Karnataka,Chikmagalur,0,,,,,0.0,unmatched,Sindagi APMC [Vijayapura] 0.67,False
+791,Karwar,Karnataka,Uttara Kannada,0,,,,,0.0,unmatched,,False
+798,Mundgod,Karnataka,Uttara Kannada,0,,,,,0.0,unmatched,,False
+2512,Nagpur(Mahatma Phule Market),Maharashtra,Nagpur,0,,,,,0.0,unmatched,,False
+2113,Bhadrawati,Maharashtra,Chandrapur,0,,,,,0.0,unmatched,APMC Baramati [Pune] 0.78; APMC Amarawati [Amarawati] 0.74; APMC Bhandara [Bhandara] 0.67,False
+10116,Shree Rameshwar Krushi Market,Maharashtra,Nashik,0,,,,,0.0,unmatched,,False
+1455,Junnar,Maharashtra,Pune,0,,,,,0.0,unmatched,Junnar(Otur) [Pune] 0.71,False
+1460,Koregaon,Maharashtra,Satara,0,,,,,0.0,unmatched,APMC Goregaon [Gondiya] 0.88; APMC Kopargaon [Ahilyanagar] 0.82; APMC Ralegaon [Yavatmal] 0.75,False
+2082,Jawali,Maharashtra,Satara,0,,,,,0.0,unmatched,APMC  Yawal [Jalgaon] 0.73; APMC Savali [Chandrapur] 0.67,False
+1437,Shirpur,Maharashtra,Dhule,0,,,,,0.0,ambiguous,APMC Shirur [Pune] 0.92; APMC Shrirampur [Ahilyanagar] 0.82; APMC  Chimur [Chandrapur] 0.62,False
+10112,Janata Agri Market (DLS Agro Infrastructure Pvt Lt,Maharashtra,Dhule,0,,,,,0.0,unmatched,"Sai Agro Infratrade Pvt Agri Market, Dist Wardha [Wardha] 0.61",False
+10117,Pratap Nana Mahale Khajgi Bajar Samiti,Maharashtra,Dhule,0,,,,,0.0,unmatched,,False
+2479,Bodwad(Varangaon),Maharashtra,Jalgaon,0,,,,,0.0,unmatched,,False
+10120,Malharshree Farmers Producer Co Ltd,Maharashtra,Nashik,0,,,,,0.0,unmatched,,False
+2486,Nashik(Devlali),Maharashtra,Nashik,0,,,,,0.0,unmatched,,False
+10119,Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,Maharashtra,Nashik,0,,,,,0.0,unmatched,,False
+2485,Malegaon(Umarane),Maharashtra,Nashik,0,,,,,0.0,unmatched,APMC Malegaon [Nashik] 0.67; Jalgaon(Masawat) [Jalgaon] 0.65,False
+1427,Bhivandi,Maharashtra,Thane,0,,,,,0.0,unmatched,APMC Vani [Yavatmal] 0.67; APMC Bhandara [Bhandara] 0.62; APMC Sindi [Wardha] 0.62,False
+2069,Shahapur,Maharashtra,Thane,0,,,,,0.0,unmatched,APMC Solapur [Solapur] 0.67; APMC Shrirampur [Ahilyanagar] 0.67; APMC Chandrapur [Chandrapur] 0.67,False
+3108,Vashi New Mumbai,Maharashtra,Mumbai,0,,,,,0.0,unmatched,,False
+2379,All India Cottonseed Crushers Association,Maharashtra,Mumbai,0,,,,,0.0,unmatched,,False
+2385,Mulshi,Maharashtra,Pune,0,,,,,0.0,unmatched,APMC Mul [Chandrapur] 0.67; APMC Morshi [Amarawati] 0.67,False
+1454,Dound,Maharashtra,Pune,0,,,,,0.0,unmatched,,False
+1805,Akkalkot,Maharashtra,Solapur,0,,,,,0.0,unmatched,APMC Akot [Akola] 0.67,False
+2498,Kurdwadi(Modnimb),Maharashtra,Solapur,0,,,,,0.0,unmatched,,False
+578,Lonand,Maharashtra,Satara,0,,,,,0.0,unmatched,APMC Lonar [Buldhana] 0.73; APMC Nandura [Buldhana] 0.62; APMC Loha [Nanded] 0.60,False
+1444,Raver,Maharashtra,Jalgaon,0,,,,,0.0,unmatched,APMC Savner [Nagpur] 0.73,False
+2491,Indapur(Bhigwan),Maharashtra,Pune,0,,,,,0.0,unmatched,APMC Chandrapur [Chandrapur] 0.64; APMC Indapur [Pune] 0.64; APMC Gangapur [Chattrapati Sambhajinagar] 0.61,False
+2914,Kangra(Jassour),Himachal Pradesh,Kangra,0,,,,,0.0,unmatched,PMY Kangra [Kangra] 0.60,False
+2908,Kullu(Patli Kuhal),Himachal Pradesh,Kullu,0,,,,,0.0,unmatched,SMY Patli Kulh [Kullu] 0.67,False
+3840,Bandrol,Himachal Pradesh,Kullu,0,,,,,0.0,unmatched,,False
+2911,Mandi(Mandi),Himachal Pradesh,Mandi,0,,,,,0.0,unmatched,,False
+3753,Santoshgarah,Himachal Pradesh,Una,0,,,,,0.0,unmatched,,False
+3838,Santoshgarh,Himachal Pradesh,Una,0,,,,,0.0,unmatched,,False
+78,Solan,Himachal Pradesh,Solan,0,,,,,0.0,unmatched,,False
+2899,Solan(Rajgarh),Himachal Pradesh,Solan,0,,,,,0.0,unmatched,SMY Rajgarh [Sirmore] 0.70,False
+2901,Solan(Banalgi),Himachal Pradesh,Solan,0,,,,,0.0,unmatched,,False
+2902,Solan(Parwanoo),Himachal Pradesh,Solan,0,,,,,0.0,unmatched,PMY Kather Solan [Solan] 0.62,False
+2903,Solan(ChakkikaMor),Himachal Pradesh,Solan,0,,,,,0.0,unmatched,PMY Kather Solan [Solan] 0.62,False
+491,Shimla,Himachal Pradesh,Shimla,0,,,,,0.0,unmatched,PMY Dhalli Shimla [Shimla] 0.63,False
+2897,Shimla and Kinnaur(Theog),Himachal Pradesh,Shimla,0,,,,,0.0,unmatched,,False
+2898,Shimla and Kinnaur(Koti),Himachal Pradesh,Shimla,0,,,,,0.0,unmatched,,False
+495,Bhuntar,Himachal Pradesh,Kullu,7617,1990.0,Himachal Pradesh,Kullu,SMY Bhuntar,1.0,exact,SMY Bhuntar [Kullu] 1.00; PMY Una [Una] 0.60,True
+76,Kullu,Himachal Pradesh,Kullu,7612,1479.0,Himachal Pradesh,Kullu,PMY Kullu,1.0,exact,PMY Kullu [Kullu] 1.00,True
+490,Hamirpur,Himachal Pradesh,Hamirpur,7002,789.0,Himachal Pradesh,Hamirpur,PMY Hamirpur,1.0,exact,PMY Hamirpur [Hamirpur] 1.00; SMY Rampur [Shimla] 0.71; SMY Palampur [Kangra] 0.62,True
+75,Kangra,Himachal Pradesh,Kangra,6928,635.0,Himachal Pradesh,Kangra,PMY Kangra,1.0,exact,PMY Kangra [Kangra] 1.00; PMY Kangni Mandi [Mandi] 0.67,True
+2907,Hamirpur(Nadaun),Himachal Pradesh,Hamirpur,6479,548.0,Himachal Pradesh,Hamirpur,SMY Nadaun,0.99,exact_paren,PMY Hamirpur [Hamirpur] 0.70,True
+172,Pune,Maharashtra,Pune,6469,8.0,Maharashtra,Pune,APMC Pune,1.0,exact,APMC Pune [Pune] 1.00; APMC Purna [Parbhani] 0.67; APMC Panvel [Raigad] 0.60,True
+492,Palampur,Himachal Pradesh,Kangra,6460,790.0,Himachal Pradesh,Kangra,SMY Palampur,1.0,exact,SMY Palampur [Kangra] 1.00; SMY Rampur [Shimla] 0.71; PMY Bilaspur [Bilaspur] 0.62,True
+487,Chamba,Himachal Pradesh,Chamba,5992,788.0,Himachal Pradesh,Chamba,PMY Chamba,1.0,exact,PMY Chamba [Chamba] 1.00,True
+2495,Pune(Khadiki),Maharashtra,Pune,5915,12.0,Maharashtra,Pune,Pune(Khadiki),1.0,exact,Pune(Khadiki) [Pune] 1.00; Pune(Moshi) [Pune] 0.64; Pune(Manjri) [Pune] 0.61,True
+2915,Kangra(Jaisinghpur),Himachal Pradesh,Kangra,5713,683.0,Himachal Pradesh,Kangra,SMY Jaisinghpur,0.99,exact_paren,SMY Jaisinghpur [Kangra] 0.76,True
+4752,Pune(Moshi),Maharashtra,Pune,5701,14.0,Maharashtra,Pune,Pune(Moshi),1.0,exact,Pune(Moshi) [Pune] 1.00; Pune(Manjri) [Pune] 0.67; Pune(Pimpri) [Pune] 0.67,True
+488,Bilaspur,Himachal Pradesh,Bilaspur,5606,353.0,Himachal Pradesh,Bilaspur,PMY Bilaspur,1.0,exact,PMY Bilaspur [Bilaspur] 1.00; SMY Palampur [Kangra] 0.62; SMY Chauri Bihal [Kullu] 0.60,True
+2910,Mandi(Takoli),Himachal Pradesh,Mandi,5584,2301.0,Himachal Pradesh,Mandi,SMY Takoli,1.0,exact,SMY Takoli [Mandi] 1.00,True
+176,Solapur,Maharashtra,Solapur,5177,33.0,Maharashtra,Solapur,APMC Solapur,1.0,exact,APMC Solapur [Solapur] 1.00; APMC Kolhapur [Kolhapur] 0.80; APMC Islampur [Sangli] 0.80,True
+489,Dhanotu (Mandi),Himachal Pradesh,Mandi,5006,1546.0,Himachal Pradesh,Mandi,SMY Dhanotu,1.0,exact,SMY Dhanotu [Mandi] 1.00,True
+168,Nasik,Maharashtra,Nashik,4945,29.0,Maharashtra,Nashik,APMC Nasik,1.0,exact,APMC Nasik [Nashik] 1.00; APMC  VASAI [Palghar] 0.60; APMC Ashti [Wardha] 0.60,True
+114,Davangere,Karnataka,Davanagere,4912,66.0,Karnataka,Davangere,Davangere APMC,1.0,exact,Davangere APMC [Davangere] 1.00,True
+1462,Satara,Maharashtra,Satara,4843,17.0,Maharashtra,Satara,APMC Satara,1.0,exact,APMC Satara [Satara] 1.00; APMC Satana [Nashik] 0.83; APMC Pathari [Parbhani] 0.62,True
+2913,Kangra(Nagrota Bagwan),Himachal Pradesh,Kangra,4800,549.0,Himachal Pradesh,Kangra,SMY Nagrota Bagwan,0.99,exact_paren,SMY Nagrota Bagwan [Kangra] 0.80,True
+159,Jalgaon,Maharashtra,Jalgaon,4770,7.0,Maharashtra,Jalgaon,APMC Jalgaon,1.0,exact,APMC Jalgaon [Jalgaon] 1.00; APMC Majalgaon [Beed] 0.88; APMC Ralegaon [Yavatmal] 0.80,True
+486,Una,Himachal Pradesh,Una,4716,2322.0,Himachal Pradesh,Una,PMY Una,1.0,exact,PMY Una [Una] 1.00; SMY Bhuntar [Kullu] 0.60,True
+4751,Pune(Manjri),Maharashtra,Pune,4583,13.0,Maharashtra,Pune,Pune(Manjri),1.0,exact,Pune(Manjri) [Pune] 1.00; Pune(Pimpri) [Pune] 0.73; Pune(Moshi) [Pune] 0.67,True
+2912,Kangra(Baijnath),Himachal Pradesh,Kangra,4388,682.0,Himachal Pradesh,Kangra,SMY Baijnath,0.99,exact_paren,SMY Baijnath [Kangra] 0.70,True
+3972,Kamthi,Maharashtra,Nagpur,4353,5.0,Maharashtra,Nagpur,APMC Kamthi,1.0,exact,APMC Kamthi [Nagpur] 1.00; APMC Pathari [Parbhani] 0.62,True
+2494,Pune(Pimpri),Maharashtra,Pune,4314,48.0,Maharashtra,Pune,Pune(Pimpri),1.0,exact,Pune(Pimpri) [Pune] 1.00; Pune(Manjri) [Pune] 0.73; Pune(Moshi) [Pune] 0.67,True
+163,Nagpur,Maharashtra,Nagpur,4191,4.0,Maharashtra,Nagpur,APMC Nagpur,1.0,exact,APMC Nagpur [Nagpur] 1.00; APMC Indapur [Pune] 0.77; APMC Gangapur [Chattrapati Sambhajinagar] 0.71,True
+2493,Khed(Chakan),Maharashtra,Pune,4140,11.0,Maharashtra,Pune,Khed(Chakan),1.0,exact,Khed(Chakan) [Pune] 1.00; APMC Gangakhed [Parbhani] 0.60,True
+2510,Chandrapur(Ganjwad),Maharashtra,Chandrapur,3870,25.0,Maharashtra,Chandrapur,Chandrapur(Ganjwad),1.0,exact,Chandrapur(Ganjwad) [Chandrapur] 1.00; APMC Chandrapur [Chandrapur] 0.71; APMC Chandwad [Nashik] 0.62,True
+160,Kolhapur,Maharashtra,Kolhapur,3745,43.0,Maharashtra,Kolhapur,APMC Kolhapur,1.0,exact,APMC Kolhapur [Kolhapur] 1.00; APMC Solapur [Solapur] 0.80; APMC Islampur [Sangli] 0.62,True
+1438,Bhusaval,Maharashtra,Jalgaon,3716,2.0,Maharashtra,Jalgaon,APMC Bhusaval,1.0,exact,APMC Bhusaval [Jalgaon] 1.00; APMC Savali [Chandrapur] 0.71,True
+170,Pimpalgaon,Maharashtra,Nashik,3555,6.0,Maharashtra,Nashik,APMC Pimpalgaon Baswant,1.0,override,,True
+1459,Karad,Maharashtra,Satara,3386,415.0,Maharashtra,Satara,APMC Karad,1.0,exact,APMC Karad [Satara] 1.00; APMC Karjat [Ahilyanagar] 0.73; APMC Karanja [Washim] 0.67,True
+1464,Vai,Maharashtra,Satara,3264,1462.0,Maharashtra,Satara,APMC Vai,1.0,exact,APMC Vai [Satara] 1.00; APMC Vani [Yavatmal] 0.86; APMC  VASAI [Palghar] 0.75,True
+858,Udupi,Karnataka,Udupi,3199,71.0,Karnataka,Udupi,Udupi APMC,1.0,exact,Udupi APMC [Udupi] 1.00,True
+1806,Akluj,Maharashtra,Solapur,3189,60.0,Maharashtra,Solapur,APMC Akluj,1.0,exact,APMC Akluj [Solapur] 1.00; APMC Vaduj [Satara] 0.60; APMC Akola [Akola] 0.60,True
+1467,Mangal Wedha,Maharashtra,Solapur,3137,72.0,Maharashtra,Solapur,APMC Mangal Wedha,1.0,exact,APMC Mangal Wedha [Solapur] 1.00; APMC Mandhal [Nagpur] 0.63,True
+2117,Ramtek,Maharashtra,Nagpur,3130,21.0,Maharashtra,Nagpur,APMC Ramtek,1.0,exact,APMC Ramtek [Nagpur] 1.00,True
+2496,"Sangli(Phale, Bhajipura Market)",Maharashtra,Sangli,2999,16.0,Maharashtra,Sangli,"Sangli(Phale, Bhajipala Market)",0.909,fuzzy,"Sangli(Phale, Bhajipala Market) [Sangli] 0.91",True
+772,Bangarpet,Karnataka,Kolar,2995,74.0,Karnataka,Kolar,Bangarpet APMC,1.0,exact,Bangarpet APMC [Kolar] 1.00,True
+177,Kalyan,Maharashtra,Thane,2615,36.0,Maharashtra,Thane,APMC Kalyan,1.0,exact,APMC Kalyan [Thane] 1.00; APMC Kalvan [Nashik] 0.83; APMC Jalana [Jalna] 0.67,True
+120,Kolar,Karnataka,Kolar,2535,1641.0,Karnataka,Kolar,Kolar APMC,1.0,exact,Kolar APMC [Kolar] 1.00; Kadur APMC [Chikkamagaluru] 0.60; Koppa APMC [Chikkamagaluru] 0.60,True
+771,Chintamani,Karnataka,Kolar,2060,207.0,Karnataka,Chikkaballapur,Chintamani APMC,1.0,exact,Chintamani APMC [Chikkaballapur] 1.00,True
+1767,Mulabagilu,Karnataka,Kolar,2057,1631.0,Karnataka,Kolar,Mulbagal APMC,1.0,override,,True
+1505,Kalmeshwar,Maharashtra,Nagpur,1959,15.0,Maharashtra,Nagpur,APMC Kalmeshwar,1.0,exact,APMC Kalmeshwar [Nagpur] 1.00,True
+515,Srinivasapur,Karnataka,Kolar,1942,871.0,Karnataka,Kolar,Srinivasapur APMC,1.0,exact,Srinivasapur APMC [Kolar] 1.00; Siddapur APMC [Uttara Kannada] 0.60,True
+579,Pandharpur,Maharashtra,Solapur,1880,19.0,Maharashtra,Solapur,APMC Pandharpur,1.0,exact,APMC Pandharpur [Solapur] 1.00; APMC Indapur [Pune] 0.71; APMC Chandrapur [Chandrapur] 0.70,True
+2900,Solan(Nalagarh),Himachal Pradesh,Solan,1824,679.0,Himachal Pradesh,Solan,SMY Nalagarh,0.99,exact_paren,SMY Nalagarh [Solan] 0.73; PMY Kather Solan [Solan] 0.62,True
+169,Lasalgaon,Maharashtra,Nashik,1801,9.0,Maharashtra,Nashik,APMC Lasalgaon,1.0,exact,APMC Lasalgaon [Nashik] 1.00; APMC Majalgaon [Beed] 0.78; APMC Jalgaon [Jalgaon] 0.75,True
+735,Chamaraj Nagar,Karnataka,Chamarajanagar,1737,83.0,Karnataka,Chamarajanagar,Chamarajanagar APMC,0.929,fuzzy,Chamarajanagar APMC [Chamarajanagar] 0.93; Ramanagara APMC [Bengaluru South] 0.67,True
+1453,Vadgaonpeth,Maharashtra,Kolhapur,1700,67.0,Maharashtra,Kolhapur,APMC Vadgaonpeth,1.0,exact,APMC Vadgaonpeth [Kolhapur] 1.00; APMC Hadgaon [Nanded] 0.67; APMC Dhadgaon [Nandurbar] 0.63,True
+575,Manmad,Maharashtra,Nashik,1686,44.0,Maharashtra,Nashik,APMC Manmad,1.0,exact,APMC Manmad [Nashik] 1.00; APMC Manora [Washim] 0.67; APMC Mangaon [Raigad] 0.62,True
+2484,Lasalgaon(Niphad),Maharashtra,Nashik,1675,53.0,Maharashtra,Nashik,Lasalgaon(Niphad),1.0,exact,Lasalgaon(Niphad) [Nashik] 1.00; Lasalgaon(Vinchur) [Nashik] 0.73; APMC Lasalgaon [Nashik] 0.72,True
+736,Kadur,Karnataka,Chikmagalur,1650,70.0,Karnataka,Chikkamagaluru,Kadur APMC,1.0,exact,Kadur APMC [Chikkamagaluru] 1.00; Ramdurga APMC [Belagavi] 0.62; Malur APMC [Kolar] 0.60,True
+521,Gundlupet,Karnataka,Chamarajanagar,1615,75.0,Karnataka,Chamarajanagar,Gundlupet APMC,1.0,exact,Gundlupet APMC [Chamarajanagar] 1.00,True
+2080,Vita,Maharashtra,Sangli,1577,56.0,Maharashtra,Sangli,APMC Vita,1.0,exact,APMC Vita [Sangli] 1.00,True
+574,Chandvad,Maharashtra,Nashik,1565,39.0,Maharashtra,Nashik,APMC Chandwad,1.0,override,,True
+1815,Sinner,Maharashtra,Nashik,1560,35.0,Maharashtra,Nashik,APMC Sinner,1.0,exact,APMC Sinner [Nashik] 1.00; APMC Sangamner [Ahilyanagar] 0.67; APMC Savner [Nagpur] 0.67,True
+1457,Islampur,Maharashtra,Sangli,1554,55.0,Maharashtra,Sangli,APMC Islampur,1.0,exact,APMC Islampur [Sangli] 1.00; APMC Solapur [Solapur] 0.80; APMC Indapur [Pune] 0.67,True
+2488,Pimpalgaon Baswant(Saykheda),Maharashtra,Nashik,1548,37.0,Maharashtra,Nashik,Pimpalgaon Baswant(Saykheda),1.0,exact,Pimpalgaon Baswant(Saykheda) [Nashik] 1.00; APMC Pimpalgaon Baswant [Nashik] 0.80; Bhokardan(Pimpalgaon Renu) [Jalna] 0.65,True
+4754,Hingna,Maharashtra,Nagpur,1539,10.0,Maharashtra,Nagpur,APMC Hingna,1.0,exact,APMC Hingna [Nagpur] 1.00; APMC Hinganghat [Wardha] 0.75; APMC Hingoli [Hingoli] 0.62,True
+162,Mumbai,Maharashtra,Mumbai,1532,51.0,Maharashtra,Mumbai,APMC Mumbai,1.0,exact,APMC Mumbai [Mumbai] 1.00; Mumbai- Fruit Market [Mumbai] 0.67; APMC Murbad [Thane] 0.67,True
+1445,Yawal,Maharashtra,Jalgaon,1445,27.0,Maharashtra,Jalgaon,APMC  Yawal,1.0,exact,APMC  Yawal [Jalgaon] 1.00; APMC Yavatmal [Yavatmal] 0.62,True
+4750,Lasalgaon(Vinchur),Maharashtra,Nashik,1399,32.0,Maharashtra,Nashik,Lasalgaon(Vinchur),1.0,exact,Lasalgaon(Vinchur) [Nashik] 1.00; Lasalgaon(Niphad) [Nashik] 0.73; APMC Lasalgaon [Nashik] 0.69,True
+167,Yeola,Maharashtra,Nashik,1387,78.0,Maharashtra,Nashik,APMC Yeola,1.0,exact,APMC Yeola [Nashik] 1.00; APMC Akola [Akola] 0.60,True
+2073,Devala,Maharashtra,Nashik,1349,68.0,Maharashtra,Nashik,APMC Devala,1.0,exact,APMC Devala [Nashik] 1.00; APMC Devani [Latur] 0.67,True
+3978,Bagepalli,Karnataka,Chikmagalur,1345,87.0,Karnataka,Chikkaballapur,Bagepalli APMC,1.0,exact,Bagepalli APMC [Chikkaballapur] 1.00; Ballari APMC [Bellary] 0.62,True
+1823,Ratnagiri (Nachane),Maharashtra,Ratnagiri,1337,40.0,Maharashtra,Ratnagiri,APMC Ratnagiri (Nachane),1.0,exact,APMC Ratnagiri (Nachane) [Ratnagiri] 1.00,True
+157,Dhule,Maharashtra,Dhule,1315,73.0,Maharashtra,Dhule,APMC Dhule,1.0,exact,APMC Dhule [Dhule] 1.00,True
+3960,Junnar(Narayangaon),Maharashtra,Pune,1289,80.0,Maharashtra,Pune,Junnar(Narayangaon),1.0,exact,Junnar(Narayangaon) [Pune] 1.00; Naigaon(Kuntur) [Nanded] 0.62,True
+2487,Dindori(Vani),Maharashtra,Nashik,1276,61.0,Maharashtra,Nashik,Dindori(Vani),1.0,exact,Dindori(Vani) [Nashik] 1.00,True
+154,Akola,Maharashtra,Akola,1259,24.0,Maharashtra,Akola,APMC Akola,1.0,exact,APMC Akola [Akola] 1.00; APMC Parola [Jalgaon] 0.73; APMC Akot [Akola] 0.67,True
+1447,Kalvan,Maharashtra,Nashik,1259,52.0,Maharashtra,Nashik,APMC Kalvan,1.0,exact,APMC Kalvan [Nashik] 1.00; APMC Kalyan [Thane] 0.83; APMC Jalana [Jalna] 0.67,True
+1831,Patan,Maharashtra,Satara,1230,47.0,Maharashtra,Satara,APMC Patan,1.0,exact,APMC Patan [Satara] 1.00; APMC Paithan [Chattrapati Sambhajinagar] 0.83; APMC Satana [Nashik] 0.73,True
+1448,Nandgaon,Maharashtra,Nashik,1177,1833.0,Maharashtra,Nashik,APMC Nandgaon,1.0,exact,APMC Nandgaon [Nashik] 1.00; APMC Anajngaon [Amarawati] 0.82; APMC Mangaon [Raigad] 0.80,True
+516,Gowribidanoor,Karnataka,Kolar,1173,69.0,Karnataka,Chikkaballapur,Gauribidanur APMC,1.0,override,,True
+4471,Dharamshala,Himachal Pradesh,Kangra,1078,812.0,Himachal Pradesh,Kangra,SMY Dharamshala,1.0,exact,SMY Dharamshala [Kangra] 1.00,True
+1801,Satana,Maharashtra,Nashik,1067,30.0,Maharashtra,Nashik,APMC Satana,1.0,exact,APMC Satana [Nashik] 1.00; APMC Satara [Satara] 0.83; APMC Patan [Satara] 0.73,True
+3958,Junnar(Alephata),Maharashtra,Pune,820,54.0,Maharashtra,Pune,Junnar(Alephata),1.0,exact,Junnar(Alephata) [Pune] 1.00,True
+3841,Rohroo,Himachal Pradesh,Shimla,796,568.0,Himachal Pradesh,Shimla,SMY Rohroo,1.0,exact,SMY Rohroo [Shimla] 1.00,True
+4760,Umrane,Maharashtra,Nashik,746,63.0,Maharashtra,Nashik,APMC Umrane,1.0,exact,APMC Umrane [Nashik] 1.00; APMC Umared [Nagpur] 0.67; APMC Umarga [Dharashiv] 0.67,True
+2909,Kullu(Chauri Bihal),Himachal Pradesh,Kullu,743,1913.0,Himachal Pradesh,Kullu,SMY Chauri Bihal,0.99,exact_paren,SMY Chauri Bihal [Kullu] 0.80,True
+2081,Palus,Maharashtra,Sangli,559,57.0,Maharashtra,Sangli,APMC Palus,1.0,exact,APMC Palus [Sangli] 1.00; APMC Akluj [Solapur] 0.60; APMC Palam [Parbhani] 0.60,True
+514,Malur,Karnataka,Kolar,504,1071.0,Karnataka,Kolar,Malur APMC,1.0,exact,Malur APMC [Kolar] 1.00; Mangaluru APMC [Dakshina Kannada] 0.71; Jagalur APMC [Davangere] 0.67,True
+118,Ranebennur,Karnataka,Haveri,471,58.0,Karnataka,Haveri,Ranebennur APMC,1.0,exact,Ranebennur APMC [Haveri] 1.00,True
+1826,Ghoti,Maharashtra,Nashik,465,31.0,Maharashtra,Nashik,APMC Ghoti,1.0,exact,APMC Ghoti [Nashik] 1.00; APMC Ghatanji [Yavatmal] 0.62; APMC Ashti [Wardha] 0.60,True
+10121,Shivsiddha Govind Producer Company Limited Sanchal,Maharashtra,Nashik,301,22.0,Maharashtra,Nashik,Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan,1.0,override,,True
+10079,Laxmi Sopan Agriculture Produce Marketing Co Ltd,Maharashtra,Solapur,296,81.0,Maharashtra,Solapur,"Laxmi-Sopan Agriculture Produce Marketing Co Ltd, Barshi, Dist Solapur",1.0,override,,True
+753,Gadag,Karnataka,Gadag,282,59.0,Karnataka,Gadag,Gadag APMC,1.0,exact,Gadag APMC [Gadag] 1.00; Byadagi APMC [Haveri] 0.67,True
+1171,Indapur,Maharashtra,Pune,227,45.0,Maharashtra,Pune,APMC Indapur,1.0,exact,APMC Indapur [Pune] 1.00; APMC Nagpur [Nagpur] 0.77; APMC Pandharpur [Solapur] 0.71,True
+3980,Jwalaji,Himachal Pradesh,Kangra,162,1988.0,Himachal Pradesh,Kangra,SMY Jwalaji,1.0,exact,SMY Jwalaji [Kangra] 1.00,True
+175,Barshi,Maharashtra,Solapur,145,1321.0,Maharashtra,Solapur,APMC Barshi,1.0,exact,APMC Barshi [Solapur] 1.00; APMC Ashti [Wardha] 0.73; APMC Dharashiv [Dharashiv] 0.67,True
+2473,Mumbai- Fruit Market,Maharashtra,Mumbai,119,28.0,Maharashtra,Mumbai,Mumbai- Fruit Market,1.0,exact,Mumbai- Fruit Market [Mumbai] 1.00; APMC Mumbai [Mumbai] 0.67,True
+10493,Jogindernagar,Himachal Pradesh,Mandi,115,813.0,Himachal Pradesh,Mandi,SMY Jogindernagar,1.0,exact,SMY Jogindernagar [Mandi] 1.00,True
+10499,Waknaghat,Himachal Pradesh,Solan,95,1182.0,Himachal Pradesh,Solan,SMY Wakhnaghat,0.947,fuzzy,SMY Wakhnaghat [Solan] 0.95,True
+1465,Karmala,Maharashtra,Solapur,60,2111.0,Maharashtra,Solapur,APMC Karmala,1.0,exact,APMC Karmala [Solapur] 1.00; APMC Karanja [Washim] 0.71; APMC Karad [Satara] 0.67,True
+570,Amalner,Maharashtra,Jalgaon,27,1418.0,Maharashtra,Jalgaon,APMC Amalner,1.0,exact,APMC Amalner [Jalgaon] 1.00; APMC Jamner [Jalgaon] 0.77; APMC Sangamner [Ahilyanagar] 0.62,True
+1463,Vaduj,Maharashtra,Satara,26,18.0,Maharashtra,Satara,APMC Vaduj,1.0,exact,APMC Vaduj [Satara] 1.00; APMC Akluj [Solapur] 0.60,True
+605,Chandrapur,Maharashtra,Chandrapur,22,1411.0,Maharashtra,Chandrapur,APMC Chandrapur,1.0,exact,APMC Chandrapur [Chandrapur] 1.00; Chandrapur(Ganjwad) [Chandrapur] 0.71; APMC Indapur [Pune] 0.71,True
+166,Malegaon,Maharashtra,Nashik,4,1639.0,Maharashtra,Nashik,APMC Malegaon,1.0,exact,APMC Malegaon [Nashik] 1.00; APMC Ralegaon [Yavatmal] 0.88; APMC Majalgaon [Beed] 0.82,True
+117,Haveri,Karnataka,Haveri,0,1612.0,Karnataka,Haveri,Haveri APMC,1.0,exact,Haveri APMC [Haveri] 1.00,True
+509,Honnali,Karnataka,Davanagere,0,408.0,Karnataka,Davangere,Honnali APMC,1.0,exact,Honnali APMC [Davangere] 1.00; Honnavar APMC [Uttara Kannada] 0.67,True
+739,Koppa,Karnataka,Chikmagalur,0,1448.0,Karnataka,Chikkamagaluru,Koppa APMC,1.0,exact,Koppa APMC [Chikkamagaluru] 1.00; Koppal APMC [Koppal] 0.91; Kolar APMC [Kolar] 0.60,True
+770,Chickkaballapura,Karnataka,Chikkaballapura,0,2385.0,Karnataka,Chikkaballapur,Chickkaballapura APMC,1.0,exact,Chickkaballapura APMC [Chikkaballapur] 1.00,True
+752,Laxmeshwar,Karnataka,Gadag,0,386.0,Karnataka,Gadag,Laxmeshwar APMC,1.0,exact,Laxmeshwar APMC [Gadag] 1.00,True
+534,Hanagal,Karnataka,Haveri,0,1449.0,Karnataka,Haveri,Hanagal APMC,1.0,exact,Hanagal APMC [Haveri] 1.00; Hosanagara APMC [Shivamogga] 0.71; Mangaluru APMC [Dakshina Kannada] 0.62,True
+369,Harihara,Karnataka,Davanagere,0,1627.0,Karnataka,Davangere,Harihara APMC,1.0,exact,Harihara APMC [Davangere] 1.00; Shikaripura APMC [Shivamogga] 0.63; Haliyala APMC [Uttara Kannada] 0.62,True
+750,Jagalur,Karnataka,Davanagere,0,2343.0,Karnataka,Davangere,Jagalur APMC,1.0,exact,Jagalur APMC [Davangere] 1.00; Mangaluru APMC [Dakshina Kannada] 0.75; Malur APMC [Kolar] 0.67,True
+845,Kundapura,Karnataka,Udupi,0,1446.0,Karnataka,Udupi,Kundapura APMC,1.0,exact,Kundapura APMC [Udupi] 1.00; Pandavapura APMC [Mandya] 0.70; Shikaripura APMC [Shivamogga] 0.60,True
+795,Yellapur,Karnataka,Uttara Kannada,0,1665.0,Karnataka,Uttara Kannada,Yellapur APMC,1.0,exact,Yellapur APMC [Uttara Kannada] 1.00,True
+796,Sirsi,Karnataka,Uttara Kannada,0,1444.0,Karnataka,Uttara Kannada,Sirsi APMC,1.0,exact,Sirsi APMC [Uttara Kannada] 1.00,True
+572,Chopada,Maharashtra,Jalgaon,0,2251.0,Maharashtra,Jalgaon,APMC Chopda,0.923,fuzzy,APMC Chopda [Jalgaon] 0.92; APMC BHOKARDAN [Jalna] 0.62; APMC Patoda [Beed] 0.62,True
+2480,Jalgaon(Masawat),Maharashtra,Jalgaon,0,2095.0,Maharashtra,Jalgaon,Jalgaon(Masawat),1.0,exact,Jalgaon(Masawat) [Jalgaon] 1.00; APMC Jalgaon [Jalgaon] 0.64,True
+2118,Parshiwani,Maharashtra,Nagpur,0,1601.0,Maharashtra,Nagpur,APMC Parshiwani,1.0,exact,APMC Parshiwani [Nagpur] 1.00; APMC Barshi Takli [Akola] 0.64; APMC Barshi [Solapur] 0.62,True
+2492,Junnar(Otur),Maharashtra,Pune,0,1844.0,Maharashtra,Pune,Junnar(Otur),1.0,exact,Junnar(Otur) [Pune] 1.00,True
+173,Khed,Maharashtra,Pune,0,38.0,Maharashtra,Pune,APMC Khed,1.0,exact,APMC Khed [Pune] 1.00; APMC Mukhed [Nanded] 0.80; APMC Jamkhed [Ahilyanagar] 0.73,True
+580,Sangola,Maharashtra,Solapur,0,1091.0,Maharashtra,Solapur,APMC Sangola,1.0,exact,APMC Sangola [Solapur] 1.00; APMC Sangli [Sangli] 0.77; APMC Sengoan [Hingoli] 0.71,True
+2497,Barshi(Vairag),Maharashtra,Solapur,0,903.0,Maharashtra,Solapur,Barshi(Vairag),1.0,exact,Barshi(Vairag) [Solapur] 1.00; APMC Barshi Takli [Akola] 0.72; APMC Barshi [Solapur] 0.63,True
+174,Sangli,Maharashtra,Sangli,0,1459.0,Maharashtra,Sangli,APMC Sangli,1.0,exact,APMC Sangli [Sangli] 1.00; APMC Sangola [Solapur] 0.77; Sangli(Miraj) [Sangli] 0.67,True
+2079,Aatpadi,Maharashtra,Sangli,0,2350.0,Maharashtra,Sangli,APMC Aatpadi,1.0,exact,APMC Aatpadi [Sangli] 1.00; APMC Rahata [Ahilyanagar] 0.62,True
+1436,Sakri,Maharashtra,Dhule,0,1733.0,Maharashtra,Dhule,APMC Sakri,1.0,exact,APMC Sakri [Dhule] 1.00; APMC Arvi [Wardha] 0.67; APMC  VASAI [Palghar] 0.60,True
+1812,Varora,Maharashtra,Chandrapur,0,1595.0,Maharashtra,Chandrapur,APMC Varora,1.0,exact,APMC Varora [Chandrapur] 1.00; APMC Armori [Gadchiroli] 0.67; APMC Parola [Jalgaon] 0.67,True
+1428,Vasai,Maharashtra,Thane,0,881.0,Maharashtra,Palghar,APMC  VASAI,1.0,exact,APMC  VASAI [Palghar] 1.00; APMC Vai [Satara] 0.75; APMC Vani [Yavatmal] 0.67,True
+1429,Ulhasnagar,Maharashtra,Thane,0,2210.0,Maharashtra,Thane,APMC Ulhasnagar,1.0,exact,APMC Ulhasnagar [Thane] 1.00; APMC Ahilyanagar [Ahilyanagar] 0.67; APMC Lasalgaon [Nashik] 0.63,True
+2067,Murbad,Maharashtra,Thane,0,2266.0,Maharashtra,Thane,APMC Murbad,1.0,exact,APMC Murbad [Thane] 1.00; APMC Murud [Raigad] 0.73; APMC Mumbai [Mumbai] 0.67,True
+2068,Palghar,Maharashtra,Thane,0,1217.0,Maharashtra,Palghar,APMC Palghar,1.0,exact,APMC Palghar [Palghar] 1.00; APMC Pathari [Parbhani] 0.71; APMC Palam [Parbhani] 0.67,True
+1456,Nira,Maharashtra,Pune,0,2391.0,Maharashtra,Pune,APMC Nira,1.0,exact,APMC Nira [Pune] 1.00; APMC Tiroda [Gondiya] 0.60; APMC Digras [Yavatmal] 0.60,True
+576,Baramati,Maharashtra,Pune,0,1691.0,Maharashtra,Pune,APMC Baramati,1.0,exact,APMC Baramati [Pune] 1.00; APMC Amarawati [Amarawati] 0.71,True
+1827,Shirur,Maharashtra,Pune,0,2037.0,Maharashtra,Pune,APMC Shirur,1.0,exact,APMC Shirur [Pune] 1.00; APMC Shrirampur [Ahilyanagar] 0.75; APMC  Chimur [Chandrapur] 0.67,True
+2489,Kolhapur(Laxmipuri),Maharashtra,Kolhapur,0,1058.0,Maharashtra,Kolhapur,Kolhapur(Laxmipuri),1.0,exact,Kolhapur(Laxmipuri) [Kolhapur] 1.00; APMC Kolhapur [Kolhapur] 0.62,True
+573,Pachora,Maharashtra,Jalgaon,0,1413.0,Maharashtra,Jalgaon,APMC Pachora,1.0,exact,APMC Pachora [Jalgaon] 1.00; APMC Parola [Jalgaon] 0.62; APMC Chopda [Jalgaon] 0.62,True
+3839,Chail Chowk,Himachal Pradesh,Mandi,0,1666.0,Himachal Pradesh,Mandi,SMY Chail Chowk,1.0,exact,SMY Chail Chowk [Mandi] 1.00,True
+2896,Shimla and Kinnaur(Rampur),Himachal Pradesh,Shimla,0,2302.0,Himachal Pradesh,Shimla,SMY Rampur,0.99,exact_paren,,True
+2925,Shimla and Kinnaur(Nerwa),Himachal Pradesh,Shimla,0,1506.0,Himachal Pradesh,Shimla,SMY Nerwa,0.99,exact_paren,,True

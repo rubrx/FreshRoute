@@ -18,12 +18,12 @@ dist/
 build/
 
 # Data — everything except reference tables (which are versioned)
-data/raw/**
-data/processed/**
+# data/raw/**
+# data/processed/**
 #data/models/**
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/models/.gitkeep
+# !data/raw/.gitkeep
+# !data/processed/.gitkeep
+# !data/models/.gitkeep
 
 # Ingestion state
 **/state.json
